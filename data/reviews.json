@@ -1,0 +1,35 @@
+{
+  "google_rating": "4.5/5",
+  "total_reviews": "139",
+  "restaurant_guru_rating": "4.4/5",
+  "source": "Restaurant Guru & Google Maps",
+  "reviews": [
+    {
+      "author": "Google User",
+      "rating": 5,
+      "text": "Spectacular service! Great atmosphere and very good prices. Clean sports bar to relax in with darts, billiards and slot machines available.",
+      "date": "2024"
+    },
+    {
+      "author": "Restaurant Guru Reviewer",
+      "rating": 4,
+      "text": "This is a Speakeasy with delicious beer and burgers. The bar has a welcoming atmosphere perfect for enjoying good drinks and games.",
+      "date": "2024"
+    },
+    {
+      "author": "Local Customer",
+      "rating": 5,
+      "text": "A must to try good beer while visiting this bar! Very affordable prices around €10-20 per person.",
+      "date": "2024"
+    }
+  ],
+  "features": [
+    "Große Auswahl an Biersorten (Large selection of beers)",
+    "Live-Veranstaltungen (Live events)",
+    "Livemusik (Live music)",
+    "Spiele (Games - darts, billiards, slot machines)",
+    "Sportübertragungen (Sports broadcasts)",
+    "Speakeasy atmosphere",
+    "Affordable prices (€10-20 per person)"
+  ]
+}

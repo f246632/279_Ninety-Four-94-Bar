@@ -1,0 +1,45 @@
+{
+  "name": "Ninety Four - 94 Bar",
+  "type": "Speakeasy Bar & Sports Bar",
+  "address": {
+    "street": "Alt-Lankwitz 94",
+    "city": "Berlin",
+    "postal_code": "12247",
+    "country": "Deutschland"
+  },
+  "contact": {
+    "phone": "+49 30 65009780",
+    "phone_display": "+49 30 65009780",
+    "email": "info@ninety-four.de",
+    "website": "https://www.ninety-four.de"
+  },
+  "hours": {
+    "monday": "13:00 - 00:00",
+    "tuesday": "13:00 - 00:00",
+    "wednesday": "13:00 - 00:00",
+    "thursday": "13:00 - 00:00",
+    "friday": "13:00 - 00:00",
+    "saturday": "13:00 - 00:00",
+    "sunday": "13:00 - 00:00",
+    "note": "Open daily from 1:00 PM to midnight"
+  },
+  "description": {
+    "short": "A stylish speakeasy bar in Berlin's Lankwitz neighborhood, offering a great selection of beers, live music, sports broadcasts, and classic bar games.",
+    "long": "Ninety Four - 94 Bar is a unique speakeasy-style sports bar located in the charming Alt-Lankwitz area of Berlin. With a spectacular atmosphere and very good prices, it's the perfect place to relax with friends over delicious beers and burgers. The bar features darts, billiards, and slot machines, making it an ideal spot for both sports enthusiasts and those looking for a laid-back evening. Live music events and sports broadcasts add to the vibrant ambiance, while the friendly service ensures a memorable experience."
+  },
+  "specialties": [
+    "Large selection of beers",
+    "Delicious burgers",
+    "Live music performances",
+    "Sports broadcasts on screens",
+    "Darts and billiards",
+    "Slot machines",
+    "Speakeasy atmosphere",
+    "Affordable prices"
+  ],
+  "price_range": "€10-20 per person",
+  "social_media": {
+    "facebook": "https://www.facebook.com/p/Ninety-Four-94-100057148521851/"
+  },
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=94+Bar+Alt-Lankwitz+94+12247+Berlin"
+}
